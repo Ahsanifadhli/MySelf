@@ -1,57 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Refleksi Mingguan</title>
   <link rel="stylesheet" href="style.css" />
-  <script src="script.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="script.js" defer></script>
 </head>
 <body>
-<form id="reflectionForm">
-  <h2>Refleksi Mingguan</h2>
+  <form id="reflectionForm">
+    <h2>Refleksi Mingguan</h2>
 
-  <!-- Tanggal Otomatis -->
-  <label for="date">Tanggal Refleksi:</label>
-  <input type="text" id="date" name="date" readonly />
+    <label for="date">Tanggal Refleksi:</label>
+    <input type="text" id="date" name="date" readonly />
 
-  <!-- Mood Mingguan -->
-  <label for="mood">Mood Mingguan:</label>
-  <select name="mood" id="mood">
-    <option value="😊">😊 Bahagia</option>
-    <option value="😐">😐 Netral</option>
-    <option value="😢">😢 Sedih</option>
-  </select>
+    <label for="mood">Mood Mingguan:</label>
+    <select name="mood" id="mood">
+      <option value="😊">😊 Bahagia</option>
+      <option value="😐">😐 Netral</option>
+      <option value="😢">😢 Sedih</option>
+    </select>
 
-  <!-- Interaksi Sosial -->
-  <label for="socialInteraction">1. Interaksi Sosial Minggu Ini:</label>
-  <textarea name="socialInteraction" rows="4" placeholder="Contoh: Bertemu teman lama, diskusi kelompok, presentasi di kelas..."></textarea>
+    <label>1. Interaksi Sosial Minggu Ini:</label>
+    <textarea name="socialInteraction" rows="3"></textarea>
 
-  <!-- Momen Keaslian -->
-  <label for="authenticMoments">2. Momen Keaslian:</label>
-  <textarea name="authenticMoments" rows="4" placeholder="Contoh: Saat menulis skrip, ngobrol jujur dengan sahabat, membuat pantun reflektif..."></textarea>
+    <label>2. Momen Keaslian:</label>
+    <textarea name="authenticMoments" rows="3"></textarea>
 
-  <!-- Momen Ketidaktepatan -->
-  <label for="maskMoments">3. Momen Ketidaktepatan (Topeng Sosial):</label>
-  <textarea name="maskMoments" rows="4" placeholder="Contoh: Tersenyum di tongkrongan padahal sedang tidak mood..."></textarea>
+    <label>3. Momen Ketidaktepatan (Topeng Sosial):</label>
+    <textarea name="maskMoments" rows="3"></textarea>
 
-  <!-- Mood dan Energi -->
-  <label for="moodEnergy">4. Mood dan Energi:</label>
-  <textarea name="moodEnergy" rows="4" placeholder="Contoh: Mood naik saat menyendiri, turun saat terlalu banyak interaksi..."></textarea>
+    <label>4. Mood dan Energi:</label>
+    <textarea name="moodEnergy" rows="3"></textarea>
 
-  <!-- Nilai dan Tujuan -->
-  <label for="valuesGoals">5. Nilai dan Tujuan:</label>
-  <textarea name="valuesGoals" rows="4" placeholder="Contoh: Aku ingin hidup jujur dan bermakna, tapi minggu ini terlalu sibuk untuk refleksi..."></textarea>
+    <label>5. Nilai dan Tujuan:</label>
+    <textarea name="valuesGoals" rows="3"></textarea>
 
-  <!-- Pertanyaan untuk Diri Sendiri -->
-  <label for="selfQuestions">6. Pertanyaan untuk Diri Sendiri:</label>
-  <textarea name="selfQuestions" rows="4" placeholder="Contoh: Apakah aku memberi ruang untuk diriku yang sebenarnya? Apa yang sedang aku cari?"></textarea>
+    <label>6. Pertanyaan untuk Diri Sendiri:</label>
+    <textarea name="selfQuestions" rows="3"></textarea>
 
-  <button type="submit">💾 Simpan Refleksi</button>
-</form>
+    <button type="submit">💾 Simpan Refleksi</button>
+  </form>
 
-<button id="exportPDF">📄 Export ke PDF</button>
-<div id="output"></div>
+  <div id="result"></div>
+
+  <div style="text-align:center; margin-top:1rem;">
+    <button id="exportPDF">📄 Export ke PDF</button>
+  </div>
 </body>
 </html>
